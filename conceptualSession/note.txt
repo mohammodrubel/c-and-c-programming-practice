@@ -1,0 +1,5 @@
+
+array reverse 
+array posetive nagetive 
+arry odd even 
+arr sum 
